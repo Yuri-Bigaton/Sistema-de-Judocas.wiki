@@ -1,1 +1,1 @@
-![]([URL=https:///][IMG]https://cdn1.imggmi.com/uploads/2019/5/7/d820832fa451b8c6cd6f53857f2dd729-full.png[/IMG][/URL] [URL=https://imggmi.com]upload[/URL])
+![https://cdn1.imggmi.com/uploads/2019/5/7/d820832fa451b8c6cd6f53857f2dd729-full.png](https://cdn1.imggmi.com/uploads/2019/5/7/d820832fa451b8c6cd6f53857f2dd729-full.png)
