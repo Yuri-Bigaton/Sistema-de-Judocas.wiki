@@ -106,7 +106,7 @@ Esta pessoa não irá interagir diretamente com o sistema. É responsável por i
  
 **4.4 Aplicações**
  
-|Nome da Aplicação| 	Descrição Casos de Uso|
+|Nome da Aplicação| 	Descrição <br>Casos de Uso|
 |:---------------:|:-------------------------:|
 |FPIJ-App	|Aplicação desktop para gerenciar as  transações de inserção, edição, busca e deleção de Filiados e Entidades. <br> Utiliza os Casos de Uso: E1, E2, E3, E4, E5, E6, E7, E8, E9, E10, E11, E12, H13, H14, H15|
 
