@@ -16,6 +16,7 @@ Diagramas:
 <br>
 
 JitaKyoei:
+<br>
 [Apresentação](https://github.com/Yuri-Bigaton/Sistema-de-Judocas/wiki/JitaKyoei-Apresenta%C3%A7%C3%A3o)
 <br>
 [SRS](https://github.com/Yuri-Bigaton/Sistema-de-Judocas/wiki/JitaKyoei_SRS)
