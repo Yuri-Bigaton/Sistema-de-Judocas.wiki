@@ -12,7 +12,6 @@ Diagramas:
 <br>
 [Diagramas Redefinidos](https://github.com/Yuri-Bigaton/Sistema-de-Judocas/wiki/Documentos-para-impress%C3%A3o)
 
-<br>
 [Formulários de Casos de Uso](https://github.com/Yuri-Bigaton/Sistema-de-Judocas/wiki/Formul%C3%A1rios-de-Casos-de-Uso)
 <br>
 
