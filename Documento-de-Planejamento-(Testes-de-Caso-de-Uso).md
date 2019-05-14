@@ -8,3 +8,4 @@
 |Fluxo Alternativo|
 |:-----:|:----:|
 |06.a (Dados inválidos foram fornecidos)<br>06.a.1 - O Sistema informa que dados inválidos foram fornecidos e solicita que os mesmos sejam corrigidos.<br>06.a.2 - Retorna para o passo 3.<br>06.b - Dados obrigatórios não foram fornecidos.<br>06.b.1 - O Sistema informa que dados obrigatórios não foram fornecidos e solicita que os mesmos sejam fornecidos.<br>06.b.2 - Retorna para o passo 3.|
+
