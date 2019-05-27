@@ -12,9 +12,7 @@
 |       |         |    | |    |
 
 ##TC01
-<br>
-###Ambiente
-<br>
+### Ambiente
 *Não possui ambiente
 <br>
 ###Procedimento
