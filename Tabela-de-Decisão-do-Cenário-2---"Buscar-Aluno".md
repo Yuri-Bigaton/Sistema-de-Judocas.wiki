@@ -11,49 +11,49 @@
 
 ## TC01
 ### Ambiente
--Não possui ambiente
+-Alunos cadastrados no sistema
 <br>
 ### Procedimento
 <br>
 1.Insere Informações do aluno
 <br>
-2.Seleciona opção "Confirmar cadastro"
+2.Seleciona opção "Buscar"
 <br>
 
 
 ### Valores
 
-|	|  Nome   | Registro CBJ| CPF| E-mail|Data Nascimento|RG|Órgão Expedidor| Fone 1|  Fone 2|
-|:-----:| :------:| :----------:| :-:| :----:|:-------------:|:-:|:------------:|:-----:|:------:|
-|   TC01| Aline | 55|02833354599|aline@gmail.com|22/09/1995|501245547|SP|(11)5454-7584|(11)5444-8544| 
+|	|  Nome   | Registro FPIJ| 
+|:-----:| :------:| :----------:| 
+|   TC01| Aline | 55|
 
 <br>
 
 ### Resultados
 
-|	|  Mensagem| 
+|	|  Aluno| 
 |:-----:| :------:|
-|   TC01| Aluno cadastrado com sucesso!|
+|   TC01|Aline|
 
 <br>
 
 ## TC02
 ### Ambiente
--Não possui ambiente
+-Alunos cadastrados no sistema
 <br>
 ### Procedimento
 <br>
 1.Insere Informações do aluno
 <br>
-2.Seleciona opção "Confirmar cadastro"
+2.Seleciona opção "Buscar"
 <br>
 
 
 ### Valores
 
-|	|  Nome   | Registro CBJ| CPF| E-mail|Data Nascimento|RG|Órgão Expedidor| Fone 1|  Fone 2|
-|:-----:| :------:| :----------:| :-:| :----:|:-------------:|:-:|:------------:|:-----:|:------:|
-|   TC02| Aline | 55|ee2|alinegmail.com|22/09/1995|501245547|SP|8787|(11)5444-8544| 
+|	|  Nome   | Registro CBJ| 
+|:-----:| :------:| :----------:| 
+|   TC02| Aline | 55|
 
 <br>
 
@@ -61,6 +61,6 @@
 
 |	|  Mensagem| 
 |:-----:| :------:|
-|   TC02| Dados Inválidos!|
+|   TC02| Nenhum aluno foi encontrado com os dados fornecidos!|
 
 <br>
