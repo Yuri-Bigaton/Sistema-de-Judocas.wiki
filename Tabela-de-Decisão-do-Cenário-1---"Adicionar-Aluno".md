@@ -55,7 +55,7 @@
 
 |	|  Nome   | Registro CBJ| CPF| E-mail|Data Nascimento|RG|Órgão Expedidor| Fone 1|  Fone 2|
 |:-----:| :------:| :----------:| :-:| :----:|:-------------:|:-:|:------------:|:-----:|:------:|
-|   TC02| Aline | 55||aline@gmail.com|22/09/1995|501245547|SP||(11)5444-8544| 
+|   TC02| Aline | 55|ee2|alinegmail.com|22/09/1995|501245547|SP|8787|(11)5444-8544| 
 
 <br>
 
@@ -64,3 +64,31 @@
 |	|  Mensagem| 
 |:-----:| :------:|
 |   TC02| Dados Inválidos!|
+
+<br>
+
+## TC02
+### Ambiente
+-Não possui ambiente
+<br>
+### Procedimento
+<br>
+1.Insere Informações do aluno
+<br>
+2.Seleciona opção "Confirmar cadastro"
+<br>
+
+
+### Valores
+
+|	|  Nome   | Registro CBJ| CPF| E-mail|Data Nascimento|RG|Órgão Expedidor| Fone 1|  Fone 2|
+|:-----:| :------:| :----------:| :-:| :----:|:-------------:|:-:|:------------:|:-----:|:------:|
+|   TC03| Aline | 55||aline@gmail.com|22/09/1995|501245547|SP||(11)5444-8544| 
+
+<br>
+
+### Resultados
+
+|	|  Mensagem| 
+|:-----:| :------:|
+|   TC03| Dados obrigatórios não foram fornecidos|
