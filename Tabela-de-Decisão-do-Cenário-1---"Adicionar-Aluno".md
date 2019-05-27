@@ -41,21 +41,21 @@
 
 ## TC02
 ### Ambiente
--Não possui ambiente
+-Professor ja cadastrado
 <br>
 ### Procedimento
 <br>
-1.Insere Informações do aluno
+1.Insere Informações do professor
 <br>
-2.Seleciona opção "Confirmar cadastro"
+2.Seleciona opção "Buscar"
 <br>
 
 
 ### Valores
 
-|	|  Nome   | Registro CBJ| CPF| E-mail|Data Nascimento|RG|Órgão Expedidor| Fone 1|  Fone 2|
-|:-----:| :------:| :----------:| :-:| :----:|:-------------:|:-:|:------------:|:-----:|:------:|
-|   TC02| Aline | 55|ee2|alinegmail.com|22/09/1995|501245547|SP|8787|(11)5444-8544| 
+|	|  Nome   | Registro CBJ| 
+|:-----:| :------:| :----------:|
+|   TC02| Yuri| || 
 
 <br>
 
@@ -63,7 +63,7 @@
 
 |	|  Mensagem| 
 |:-----:| :------:|
-|   TC02| Dados Inválidos!|
+|   TC02| Professor não encontrado!|
 
 <br>
 
