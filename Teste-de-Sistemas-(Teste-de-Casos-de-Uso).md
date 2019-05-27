@@ -1,1 +1,1 @@
-.
+[Cenário 1](https://github.com/Yuri-Bigaton/Sistema-de-Judocas/wiki/Cen%C3%A1rio-1)
