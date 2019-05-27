@@ -13,7 +13,7 @@
 
 ## TC01
 ### Ambiente
-*Não possui ambiente
+-Não possui ambiente
 <br>
 ###Procedimento
 1.Insere Informações do aluno
