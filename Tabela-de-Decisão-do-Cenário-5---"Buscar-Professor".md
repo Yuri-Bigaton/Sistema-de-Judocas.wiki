@@ -35,3 +35,31 @@
 |   TC01| Professor cadastrado com sucesso!|
 
 <br>
+
+## TC02
+### Ambiente
+-Professor ja cadastrado
+<br>
+### Procedimento
+<br>
+1.Insere Informações do professor
+<br>
+2.Seleciona opção "Buscar"
+<br>
+
+
+### Valores
+
+|	|  Nome   | Registro CBJ| 
+|:-----:| :------:| :----------:| 
+|   TC02| Luis| 555d|
+
+<br>
+
+### Resultados
+
+|	|  Professor| 
+|:-----:| :------:|
+|   TC02| Dados Inválidos|
+
+<br>
