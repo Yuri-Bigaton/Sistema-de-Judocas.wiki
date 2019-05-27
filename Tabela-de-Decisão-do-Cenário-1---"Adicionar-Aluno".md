@@ -11,17 +11,17 @@
 |       |Sistema solicita dados não fornecidos| | |Sim|
 |       |         |    | |    |
 
-## TC01
+##TC01
 <br>
-### Ambiente
+###Ambiente
 <br>
-* Não possui ambiente
+*Não possui ambiente
 <br>
-### Procedimento
-1. Insere Informações do aluno
-2. Seleciona opção "Confirmar cadastro"
+###Procedimento
+1.Insere Informações do aluno
+2.Seleciona opção "Confirmar cadastro"
 <br>
-### Valores
+###Valores
 |	|  Nome   | Registro CBJ| CPF| E-mail|Data Nascimento|RG|Órgão Expedidor| Fone 1|  Fone 2|
 |:-----:| :------:| :----------:| :-:| :----:|:-------------:|:----:|:----:|:----:|:----:|
 |   TC01| Aline | 55|02833354599|aline@gmail.com|22/09/1995|501245547|SP|(11)5454-7584|(11)5444-8544| 
