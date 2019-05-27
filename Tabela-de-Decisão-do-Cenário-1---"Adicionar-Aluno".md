@@ -15,7 +15,8 @@
 ### Ambiente
 -Não possui ambiente
 <br>
-###Procedimento
+### Procedimento
+<br>
 1.Insere Informações do aluno
 <br>
 2.Seleciona opção "Confirmar cadastro"
@@ -30,6 +31,7 @@
 
 <br>
 ### Resultados
+
 |	|  Mensagem| 
 |:-----:| :------:|
 |   TC01| Aluno cadastrado com sucesso!|
