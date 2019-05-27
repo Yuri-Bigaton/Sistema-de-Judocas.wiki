@@ -55,7 +55,7 @@
 
 |	|  Nome   | Registro CBJ| 
 |:-----:| :------:| :----------:| 
-|   TC02| Aline | |
+|   TC02| Yuri| |
 
 <br>
 
@@ -63,7 +63,7 @@
 
 |	|  Alunos| 
 |:-----:| :------:|
-|   TC02| Aline|
+|   TC02| Yuri|
 
 <br>
 
@@ -83,7 +83,7 @@
 
 |	|  Nome   | Registro CBJ| CPF| E-mail|Data Nascimento|RG|Órgão Expedidor| Fone 1|  Fone 2|
 |:-----:| :------:| :----------:| :-:| :----:|:-------------:|:-:|:------------:|:-----:|:------:|
-|   TC03| Amanda| 55adwada|22|aline@gmail.com|22/09/1995|501245547|SP|(11)5444-8544| 222|
+|   TC03| Yuri| 55adwada|22|aline@gmail.com|22/09/1995|501245547|SP|(11)5444-8544| 222|
 
 <br>
 
