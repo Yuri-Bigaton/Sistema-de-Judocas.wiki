@@ -27,7 +27,7 @@
 
 |	|  Nome   | Registro CBJ| CPF| E-mail|Data Nascimento|RG|Órgão Expedidor| Fone 1|  Fone 2|
 |:-----:| :------:| :----------:| :-:| :----:|:-------------:|:-:|:------------:|:-----:|:------:|
-|   TC01| Yuri| 55|32132132155|yuri@gmail.com|22/09/2011|501245547|SP|(11)5444-2244|(11)5444-8544| 
+|   TC01| Aline| 55|32132132155|aline@gmail.com|22/09/2011|501245547|SP|(11)5444-2244|(11)5444-8544| 
 
 <br>
 
@@ -55,7 +55,7 @@
 
 |	|  Nome   | Registro CBJ| 
 |:-----:| :------:| :----------:| 
-|   TC02| Yuri| |
+|   TC02| Aline| |
 
 <br>
 
@@ -63,7 +63,7 @@
 
 |	|  Alunos| 
 |:-----:| :------:|
-|   TC02| Yuri|
+|   TC02| Aline|
 
 <br>
 
@@ -83,7 +83,7 @@
 
 |	|  Nome   | Registro CBJ| CPF| E-mail|Data Nascimento|RG|Órgão Expedidor| Fone 1|  Fone 2|
 |:-----:| :------:| :----------:| :-:| :----:|:-------------:|:-:|:------------:|:-----:|:------:|
-|   TC03| Yuri| 55adwada|22|aline@gmail.com|22/09/1995|501245547|SP|(11)5444-8544| 222|
+|   TC03| Aline| 55adwada|22|aline@gmail.com|22/09/1995|501245547|SP|(11)5444-8544| 222|
 
 <br>
 
@@ -111,7 +111,7 @@
 
 |	|  Nome   | Registro CBJ| CPF| E-mail|Data Nascimento|RG|Órgão Expedidor| Fone 1|  Fone 2|
 |:-----:| :------:| :----------:| :-:| :----:|:-------------:|:-:|:------------:|:-----:|:------:|
-|   TC04| Yuri| ||aline@gmail.com|22/09/1995|501245547|SP||(11)5444-8544| 
+|   TC04| Aline| ||aline@gmail.com|22/09/1995|501245547|SP||(11)5444-8544| 
 
 <br>
 
