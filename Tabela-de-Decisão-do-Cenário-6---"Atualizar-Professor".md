@@ -34,7 +34,7 @@
 
 ### Resultados
 
-|	|  Aluno| 
+|	|  Professor| 
 |:-----:| :------:|
 |   TC01|Dados Atualizados com sucesso.|
 
@@ -62,7 +62,7 @@
 
 ### Resultados
 
-|	|  Alunos| 
+|	|  Professor| 
 |:-----:| :------:|
 |   TC02| Aline|
 
