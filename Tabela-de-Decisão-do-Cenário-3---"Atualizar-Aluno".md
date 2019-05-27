@@ -19,15 +19,15 @@
 <br>
 1.Insere Informações do aluno (Nome ou Registro)
 <br>
-2.Seleciona opção "Atualizar Dados"
+2.Seleciona opção "Atualizar"
 <br>
 
 
 ### Valores
 
-|	|  Nome   | Registro FPIJ| 
-|:-----:| :------:| :----------:| 
-|   TC01| Aline | 5|
+|	|  Nome   | Registro CBJ| CPF| E-mail|Data Nascimento|RG|Órgão Expedidor| Fone 1|  Fone 2|
+|:-----:| :------:| :----------:| :-:| :----:|:-------------:|:-:|:------------:|:-----:|:------:|
+|   TC01| Amanda| 55||aline@gmail.com|22/09/1995|501245547|SP||(11)5444-8544| 
 
 <br>
 
@@ -55,7 +55,35 @@
 
 |	|  Nome   | Registro CBJ| 
 |:-----:| :------:| :----------:| 
-|   TC02| Aline | 55|
+|   TC02| Aline | |
+
+<br>
+
+### Resultados
+
+|	|  Alunos| 
+|:-----:| :------:|
+|   TC02| Aline|
+
+<br>
+
+## TC03
+### Ambiente
+-Alunos cadastrados no sistema
+<br>
+### Procedimento
+<br>
+1.Insere Informações do aluno
+<br>
+2.Seleciona opção "Buscar"
+<br>
+
+
+### Valores
+
+|	|  Nome   | Registro CBJ| CPF| E-mail|Data Nascimento|RG|Órgão Expedidor| Fone 1|  Fone 2|
+|:-----:| :------:| :----------:| :-:| :----:|:-------------:|:-:|:------------:|:-----:|:------:|
+|   TC03| Amanda| 55adwada||aline@gmail.com|22/09/1995|501245547|SP||(11)5444-8544| 
 
 <br>
 
@@ -63,6 +91,34 @@
 
 |	|  Mensagem| 
 |:-----:| :------:|
-|   TC02| Nenhum aluno foi encontrado com os dados fornecidos!|
+|   TC03| Dados Inválidos|
+
+<br>
+
+## TC04
+### Ambiente
+-Alunos cadastrados no sistema
+<br>
+### Procedimento
+<br>
+1.Insere Informações do aluno
+<br>
+2.Seleciona opção "Buscar"
+<br>
+
+
+### Valores
+
+|	|  Nome   | Registro CBJ| CPF| E-mail|Data Nascimento|RG|Órgão Expedidor| Fone 1|  Fone 2|
+|:-----:| :------:| :----------:| :-:| :----:|:-------------:|:-:|:------------:|:-----:|:------:|
+|   TC04| Amanda| ||aline@gmail.com|22/09/1995|501245547|SP||(11)5444-8544| 
+
+<br>
+
+### Resultados
+
+|	|  Mensagem| 
+|:-----:| :------:|
+|   TC04| Dados obrigatórios não fornecidos|
 
 <br>
