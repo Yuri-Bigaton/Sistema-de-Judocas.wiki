@@ -27,7 +27,7 @@
 
 |	|  Nome   | Registro CBJ| CPF| E-mail|Data Nascimento|RG|Órgão Expedidor| Fone 1|  Fone 2|
 |:-----:| :------:| :----------:| :-:| :----:|:-------------:|:-:|:------------:|:-----:|:------:|
-|   TC01| Amanda| 55||aline@gmail.com|22/09/1995|501245547|SP||(11)5444-8544| 
+|   TC01| Amanda| 55|ee2|aline@gmail.com|22/09/1995|501245547|SP||(11)5444-8544| 
 
 <br>
 
