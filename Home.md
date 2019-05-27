@@ -24,5 +24,5 @@ JitaKyoei:
 <br>
 Teste de Sistemas:
 <br>
-[Teste de Casos de Uso](https://github.com/Yuri-Bigaton/Sistema-de-Judocas/wiki/Teste-de-Sistemas-(Teste-de-Casos-de-Uso))
+[Teste de Sistemas (Teste de Casos de Uso)](https://github.com/Yuri-Bigaton/Sistema-de-Judocas/wiki/Teste-de-Sistemas-(Teste-de-Casos-de-Uso))
 
